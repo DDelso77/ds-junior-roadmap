@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dados grandes (datasets não versionam — use links em MATERIAL.md)
+*.csv
+*.xlsx
+*.parquet
+*.zip
+data/raw/
+
+# IDE e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Segredos (chaves de API de LLMs, etc.)
+.env
+*.key
+credentials/
