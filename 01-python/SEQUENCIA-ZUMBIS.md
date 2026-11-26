@@ -1,168 +1,135 @@
-# 🎬 Sequência de Estudos — Python para Zumbis (playlist oficial)
+# 🎬 Trilha Vídeo a Vídeo — Python para Zumbis (Playlist Oficial v2)
 
-> **Playlist:** https://www.youtube.com/playlist?list=PLUukMN0DTKCtbzhbYe2jdF4cr8MOWClXc
-> **Primeiro vídeo:** TWP000 → https://www.youtube.com/watch?v=YO58tXerKDc
-> **Exercícios oficiais do curso:** https://github.com/fmasanori/PPZ
+> **Playlist oficial:** https://www.youtube.com/playlist?list=PLUukMN0DTKCtbzhbYe2jdF4cr8MOWClXc
+> **Exercícios oficiais (Listas I–XIV):** https://github.com/fmasanori/PPZ
 >
-> ⚠️ **Regra:** assista sempre na **ordem da playlist** (os números TWP crescem). No YouTube, alguns títulos aparecem em inglês — isso é normal (versão do curso); o conteúdo e a ordem são os mesmos mapeados abaixo.
+> ✅ **Como usar:** assista os vídeos **nesta ordem, um por vez**, clicando no link.
+> Marque `[x]` quando terminar o vídeo E o exercício do marco.
+> No YouTube, alguns títulos aparecem em inglês (tradução do canal) — os links abaixo levam exatamente ao vídeo certo, sem risco de erro.
+> O curso tem 64 vídeos; **só os 48 primeiros fazem parte do seu trilho** (de 49 em diante é opcional).
 
 ---
 
-## 📆 Visão geral: 6 semanas, 8 blocos
+## 📆 Semana 1 — 🌱 Primeiros passos (vídeos 1–8)
 
-| Semana | Bloco | Assunto | Vídeos TWP | Vídeo total |
-|---|---|---|---|---|
-| 1 | 🌱 Bloco 1 | Primeiros passos | TWP000–060 | ~54 min |
-| 2 | 🔀 Bloco 2 | Decisões (condicionais) | TWP100–140 | ~27 min |
-| 3 | 🔁 Bloco 3 | Repetições (laços) | TWP200–266 | ~32 min |
-| 4 | 📦 Bloco 4 | Listas e Strings | TWP270–290 | ~40 min |
-| 5 | 🎲 Bloco 5 | Funções e Random | TWP292–298 | ~19 min |
-| 5 | 📂 Bloco 6 | Arquivos e Dicionários | TWP310–345 | ~22 min |
-| 6 | 🏦 Bloco 7 | Classes e Objetos (POO) | TWP350–357 | ~23 min |
-| 6 | 🧰 Bloco 8 | Módulos e Exceções | TWP440–443, 460 | ~19 min |
+*(~40 min de vídeo · 1h/dia de estudo)*
 
----
+- [ ] **1.** [TWP000 — Apresentação e Motivação do curso](https://youtu.be/YO58tXerKDc) · 3:44
+- [ ] **2.** [TWP010 — Instalando o Python](https://youtu.be/HMeshqR0QEY) · 1:15
+- [ ] **3.** [TWP020 — Hello World Interativo](https://youtu.be/i30_y97aktQ) · 8:11
+- [ ] **4.** [TWP030 — Declarando nossas primeiras variáveis](https://youtu.be/qHx8SRYqW2E) · 7:16
+- [ ] **5.** [TWP040 — Operadores relacionais e lógicos](https://youtu.be/pDi5VtF9TfA) · 4:31
+- [ ] **6.** [TWP050 — Tipagem dinâmica e forte](https://youtu.be/Az0ri1W2Ygc) · 3:40
+- [ ] **7.** [TWP060 — Teste de Mesa e Entrada de Dados](https://youtu.be/mZt2oBlk7OY) · 8:09
+- [ ] **8.** [TWP070 — Comentários e resolução da Lista I de Exercícios](https://youtu.be/IZwUmam6K5c) · 7:32
 
-## 🌱 Bloco 1 — Primeiros passos (Semana 1)
-
-| # | Vídeo | Duração | O que você aprende |
-|---|---|---|---|
-| 1 | TWP000 — Apresentação e Motivação | 16:10 | O que é o curso, como funciona |
-| 2 | TWP010 — Hello World Interativo | 6:13 | Rodar o primeiro programa no terminal |
-| 3 | TWP020 — Variáveis e modo edição | 8:41 | Criar variáveis, usar editor |
-| 4 | TWP030 — Operadores relacionais e lógicos | 5:05 | Comparações, `and`, `or`, `not` |
-| 5 | TWP040 — Marcadores | 4:07 | Formatando saídas |
-| 6 | TWP050 — Tipagem dinâmica, forte e múltipla | 3:03 | Como Python trata tipos |
-| 7 | TWP052 — Teste de Mesa ou Simulação | 3:00 | Simular código no papel |
-| 8 | TWP053 — Entrada de Dados | 4:01 | `input()`, conversão de tipos |
-| 9 | TWP060 — Comentários e 2 elevado a um milhão | 3:10 | Comentários, potência do Python |
-
-**Prática:** 5 exercícios BeeCrowd (nível iniciante) + salvar em `exercicios/beecrowd/`
-**✅ Marco:** criar um programinha que pergunta nome/idade e responde com cálculo.
-
-## 🔀 Bloco 2 — Decisões (Semana 2)
-
-| # | Vídeo | Duração |
-|---|---|---|
-| 10 | TWP100 — Condições (`if`) | 5:33 |
-| 11 | TWP110 — Else | 5:41 |
-| 12 | TWP120 — Estruturas aninhadas | 4:29 |
-| 13 | TWP130 — Maior de três inteiros | 3:14 |
-| 14 | TWP130 — elif | 4:04 |
-| 15 | TWP140 — Exercício das latas de tinta | 3:49 |
-
-**Prática:** 5 exercícios de decisão no BeeCrowd.
-**✅ Marco:** programa que calcula quantas latas de tinta para pintar uma parede.
-
-## 🔁 Bloco 3 — Repetições (Semana 3)
-
-| # | Vídeo | Duração |
-|---|---|---|
-| 16 | TWP200 — Repetições (`while`) | 5:39 |
-| 17 | TWP210 — Inteiros até um fim | 1:49 |
-| 18 | TWP220 — Pares com módulo | 1:12 |
-| 19 | TWP230 — Acumuladores | 4:12 |
-| 20 | TWP240 — Média de 10 números inteiros | 2:22 |
-| 21 | TWP250 — Fatorial e Break | 4:19 |
-| 22 | TWP260 — Repetições aninhadas | 2:32 |
-| 23 | TWP265 — Exercício: Fibonacci | 5:36 |
-| 24 | TWP266 — Exercício: Euclides (MDC) | 3:47 |
-
-**Prática:** 5 exercícios de repetição no BeeCrowd.
-**✅ Marco:** Fibonacci e cálculo de média funcionando de verdade.
-
-## 📦 Bloco 4 — Listas e Strings (Semana 4)
-
-| # | Vídeo | Duração |
-|---|---|---|
-| 25 | TWP270 — Listas | 5:59 |
-| 26 | TWP271 — Média de 5 notas | 2:32 |
-| 27 | TWP272 — Ler um vetor | 2:13 |
-| 28 | TWP273 — Vetor na ordem inversa | 1:14 |
-| 29 | TWP274 — Média de quatro notas | 2:08 |
-| 30 | TWP275 — Contar consoantes | 2:59 |
-| 31 | TWP280 — Strings | 4:19 |
-| 32 | TWP282 — Strings: Palíndromes | 1:31 |
-| 33 | TWP283 — Strings são imutáveis | 2:17 |
-| 34 | TWP285 — String: Métodos | 7:14 |
-| 35 | TWP286 — Exercício: Mês por Extenso | 1:35 |
-| 36 | TWP288 — Coding Dojo | 4:31 |
-| 37 | TWP290 — For é um While Enrustido | 2:56 |
-
-**Prática:** 5 exercícios de listas/strings.
-**✅ Marco:** detectar palíndromos e trabalhar listas de notas.
-
-## 🎲 Bloco 5 — Funções e Random (Semana 5, parte 1)
-
-| # | Vídeo | Duração |
-|---|---|---|
-| 38 | TWP292 — Funções | 2:55 |
-| 39 | TWP293 — Fatorial função e Globais vs Locais | 3:41 |
-| 40 | TWP295 — Módulo Random | 4:30 |
-| 41 | TWP296 — Embaralha | 0:59 |
-| 42 | TWP297 — Lista de 15 inteiros aleatórios | 1:26 |
-| 43 | TWP298 — Lista de 15 aleatórios distintos | 1:33 |
-
-**Prática:** escrever 3 funções próprias + jogo de adivinhação com random.
-**✅ Marco:** reescrever o Fibonacci usando função.
-
-## 📂 Bloco 6 — Arquivos e Dicionários (Semana 5, parte 2)
-
-| # | Vídeo | Duração |
-|---|---|---|
-| 44 | TWP310 — Arquivos | 3:04 |
-| 45 | TWP315 — Arquivos cont | 1:29 |
-| 46 | TWP320 — Arquivos Python Way | 4:13 |
-| 47 | TWP325 — Pseudo Cripto | 3:21 |
-| 48 | TWP330 — Validação Endereço IP | 4:24 |
-| 49 | TWP335 — Gravando HTML | 1:46 |
-| 50 | TWP340 — Dicionários | 3:52 |
-| 51 | TWP345 — Word Count com Dicionários | 4:39 |
-
-**Prática:** programa que conta palavras de um arquivo texto.
-**✅ Marco:** ler arquivo, processar e salvar resultado — base para trabalhar com dados!
-
-## 🏦 Bloco 7 — Classes e Objetos (Semana 6, parte 1)
-
-| # | Vídeo | Duração |
-|---|---|---|
-| 52 | TWP350 — Classes e Objetos | 8:01 |
-| 53 | TWP352 — Banco Tatú: conta sem extrato | 3:20 |
-| 54 | TWP353 — Banco Tatú com extrato | 4:56 |
-| 55 | TWP355 — Banco Tatú com Conta Especial | 4:14 |
-| 56 | TWP360 — PythonTutor para depurar código | 1:57 |
-
-**Prática:** criar sua própria classe (ex.: `ContaBancaria`).
-**✅ Marco:** entender `self`, métodos e atributos.
-
-## 🧰 Bloco 8 — Módulos e Exceções (Semana 6, parte 2)
-
-| # | Vídeo | Duração |
-|---|---|---|
-| 57 | TWP440 — Módulos | 3:31 |
-| 58 | TWP442 — Criar módulo banco | 5:33 |
-| 59 | TWP443 — Módulos: desconto fatec e japa | 3:33 |
-| 60 | TWP460 — Tratamento de Exceções | 6:31 |
-
-**✅ Marco final do curso:** usar `try/except` e organizar código em módulos.
+**🎯 Marco prático:** resolver os exercícios da Lista I junto com o vídeo + 3 exercícios do BeeCrowd (soma, area, entrada de dados).
 
 ---
 
-## ⏭️ O que NÃO assistir (por enquanto)
+## 📆 Semana 2 — 🔀 Decisões (vídeos 9–17)
 
-Estes blocos do TWP são legais, mas **não são prioridade para Ciência de Dados** — deixe para depois, se quiser:
+*(~30 min de vídeo)*
 
-- TWP300–301 (Google Developer Day), TWP356–405 (revisões e bruxarias) — opcionais, úteis só se algo ficou confuso
-- TWP415–437 (Hackeando Facebook/Reddit) — curiosidade
-- TWP450–465 (Interfaces GUI) e TWP463–465 (DJ Mix)
-- TWP467–470 (Recursão) — volte aqui se cair em entrevista
-- TWP473–482 (Pygame) — jogos, não é nosso foco
-- TWP490–502 (Web: Bottle/Web2py) e TWP510 (Geradores) — para depois do roadmap
+- [ ] **9.** [TWP100 — Condições: o maior de dois inteiros](https://youtu.be/1V2K19atNbg) · 1:24
+- [ ] **10.** [TWP105 — Maior de dois números, comentado](https://youtu.be/ynqoFmPtNwg) · 2:24
+- [ ] **11.** [TWP110 — Condições complementares (else)](https://youtu.be/edeDmCN9_oA) · 1:38
+- [ ] **12.** [TWP115 — Condições complementares, explicação](https://youtu.be/wLRPo8hydXc) · 2:05
+- [ ] **13.** [TWP120 — Exercício de velocidade (resolução)](https://youtu.be/NvVVMPIJmdI) · 4:01
+- [ ] **14.** [TWP125 — Estruturas aninhadas](https://youtu.be/qHGki5ZSfi0) · 2:39
+- [ ] **15.** [TWP130 — elif](https://youtu.be/NYD16LUbVKg) · 2:34
+- [ ] **16.** [TWP135 — Dicas da Lista II](https://youtu.be/jVlwYb8AiCs) · 5:31
+- [ ] **17.** [TWP140 — Lista II comentada](https://youtu.be/P7NzRyfc51M) · 7:36
+
+**🎯 Marco prático:** resolver a Lista II junto com os vídeos 16–17.
 
 ---
 
-## 🏁 Depois do bloco 8
+## 📆 Semana 3 — 🔁 Repetições (vídeos 18–24)
 
-1. Avaliação do módulo com o assistente (Módulo 01 marcado como concluído ✅)
-2. Seguir para Pandas: **Kaggle Learn Pandas** (ver MATERIAL.md, Trilha C)
-3. Nesse ponto o `PROGRESSO.md` já deve estar ~70% marcado
+*(~31 min de vídeo)*
+
+- [ ] **18.** [TWP150 — Repetições: imprimindo de 1 a 3](https://youtu.be/QDTHpEPAhlo) · 5:06
+- [ ] **19.** [TWP160 — Imprimir de 1 até o número do usuário](https://youtu.be/NQ3RbmnwBTg) · 1:18
+- [ ] **20.** [TWP165 — Pares, contadores e acumuladores](https://youtu.be/Vz6XNxReuNo) · 3:50
+- [ ] **21.** [TWP170 — Fatorial](https://youtu.be/Ur5u8BdMMr0) · 2:31
+- [ ] **22.** [TWP175 — Break (interrompendo o laço)](https://youtu.be/Sf0AVIInI30) · 3:45
+- [ ] **23.** [TWP180 — While dentro de while + Lista III](https://youtu.be/e7Hq7EyURY4) · 9:26
+- [ ] **24.** [TWP185 — Resolução da Lista III](https://youtu.be/_gj5rOLTITo) · 5:24
+
+**🎯 Marco prático:** fatorial e tabuada funcionando + 2 exercícios de repetição no BeeCrowd.
+
+---
+
+## 📆 Semana 4 — 📦 Listas e Strings (vídeos 25–31)
+
+*(~30 min de vídeo)*
+
+- [ ] **25.** [TWP200 — Listas](https://youtu.be/MnlYp04aDu8) · 3:53
+- [ ] **26.** [TWP205 — Listas são trens de dados](https://youtu.be/ODmif6LX3pA) · 2:46
+- [ ] **27.** [TWP210 — Exercícios de listas](https://youtu.be/mOpSIrlSpFs) · 3:46
+- [ ] **28.** [TWP220 — Strings](https://youtu.be/HR8TfU6ZKkQ) · 3:28
+- [ ] **29.** [TWP225 — Strings são imutáveis](https://youtu.be/YeIxGB-x4Ac) · 3:14
+- [ ] **30.** [TWP230 — Superpoderes das strings: métodos do objeto](https://youtu.be/BEmEvv1Tomg) · 6:28
+- [ ] **31.** [TWP240 — Mês por extenso (exercício)](https://youtu.be/YQEyKsG7WZk) · 4:53
+
+**🎯 Marco prático:** média de notas em uma lista + detector de palíndromo.
+
+---
+
+## 📆 Semana 5 — 🎲 For, Funções, Random e Listas IV/V (vídeos 32–38)
+
+*(~31 min de vídeo)*
+
+- [ ] **32.** [TWP250 — For: o while turbinado](https://youtu.be/bBeVUCX3MCM) · 4:35
+- [ ] **33.** [TWP255 — Funções com def](https://youtu.be/Hkjx_723dG8) · 3:58
+- [ ] **34.** [TWP260 — Variáveis locais e globais](https://youtu.be/HZ6nI20Y92M) · 2:18
+- [ ] **35.** [TWP265 — Random e funções aleatórias](https://youtu.be/ssLPCllT3l0) · 3:03
+- [ ] **36.** [TWP270 — Dicas das Listas IV e V](https://youtu.be/0bxgmJp5gQk) · 8:06
+- [ ] **37.** [TWP275 — Resolução da Lista III Desafio](https://youtu.be/g-Ag4Yvjhww) · 5:09
+- [ ] **38.** [TWP280 — Resolução das Listas IV e V](https://youtu.be/hRvlqsl24bk) · 8:42
+
+**🎯 Marco prático:** jogo de adivinhação com `random` + reescrever um exercício antigo usando função.
+
+---
+
+## 📆 Semana 6 — 📂 Arquivos, Dicionários e POO (vídeos 39–41)
+
+*(~27 min de vídeo — vídeos mais longos, dedique a semana)*
+
+- [ ] **39.** [TWP310 — Exercício "42 é a resposta para tudo"](https://youtu.be/0KU2ntx0MZc) · 4:36
+- [ ] **40.** [TWP300 — Arquivos e Dicionários](https://youtu.be/EEnmjT4GVJM) · 12:53
+- [ ] **41.** [TWP305 — Classes e Objetos](https://youtu.be/52ns4X7Ny6k) · 9:09
+
+**🎯 Marco prático:** programa que lê um arquivo texto e conta palavras (dicionário) + criar sua classe `ContaBancaria`.
+
+---
+
+## 📆 Semana 7 — 🏁 Revisões gerais + Avaliação (vídeos 42–48)
+
+*(~49 min de vídeo — consolidação de tudo)*
+
+- [ ] **42.** [TWP350 — Revisão Geral 1](https://youtu.be/-dXU5549iDU) · 9:35
+- [ ] **43.** [TWP360 — Revisão de Strings](https://youtu.be/3q1XLzDkvWc) · 12:41
+- [ ] **44.** [TWP365 — Revisão de Funções + API de piadas](https://youtu.be/GJEl8GOc0EM) · 6:39
+- [ ] **45.** [TWP370 — Revisão de Arquivos e Listas](https://youtu.be/QdOWWmj_AzQ) · 6:25
+- [ ] **46.** [TWP375 — Revisão de Dicionários](https://youtu.be/tqynXZ6AbK8) · 2:03
+- [ ] **47.** [TWP380 — Banco de Dados (conceito inicial)](https://youtu.be/wZa6Ufd-U3E) · 2:45
+- [ ] **48.** [TWP400 — Exercícios e Desafios de Programação](https://youtu.be/YgyjwJy2-4A) · 8:18
+
+**🎯 Marco final:** avaliação prática com o assistente → **Módulo 01 (Python) concluído** ✅
+
+---
+
+## ⏭️ De 49 em diante — OPCIONAL (não faz parte do trilho)
+
+Vídeos 49–64 da playlist (Coding Bat, Google Python Class, revisão MIT, jogo da forca, palestras) são listas de exercícios extras e eventos antigos. **Faça depois, se quiser reforço.** Não bloqueiam seu avanço para o Módulo 02 (SQL).
+
+---
+
+## 🔄 Seu ritual a cada vídeo
+
+```
+1. Assistir o vídeo → 2. Digitar o código você mesmo (nunca colar)
+→ 3. Salvar em exercicios/ → 4. Marcar [x] aqui → 5. Avisar o assistente
+```
