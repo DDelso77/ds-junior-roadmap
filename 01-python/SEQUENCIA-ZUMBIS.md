@@ -10,6 +10,20 @@
 
 ---
 
+## 🛡️ Regra de ouro: conceito × ferramenta
+
+O curso é de ~2016, mas o que ele ensina **não envelhece**: variáveis, condições, laços, listas, funções, dicionários e classes são sintaxe pura do Python 3 — idêntica desde 2008. O que envelhece é apenas a "embalagem" (editor antigo, janelas de instalação).
+
+| O que vejo no vídeo | O que faço |
+|---|---|
+| **Conteúdo conceitual** (código, lógica, explicação) | Copio e pratico exatamente como o professor |
+| **Interface/janela diferente** do meu computador | Parei e perguntei ao assistente — ele mostra a versão 2026 |
+| **Recurso moderno** não citado no vídeo (ex.: f-strings) | Perguntei ao assistente como se faz hoje |
+
+> 💡 Em entrevista, saber explicar essa diferença (conceito atemporal × ferramenta mutável) é um sinal de maturidade técnica.
+
+---
+
 ## 📆 Semana 1 — 🌱 Primeiros passos (vídeos 1–8)
 
 *(~40 min de vídeo · 1h/dia de estudo)*
