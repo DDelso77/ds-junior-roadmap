@@ -22,7 +22,7 @@
 | Recurso | Tipo | Idioma | Custo | Link |
 |---|---|---|---|---|
 | **Curso em Vídeo — Python 3** (Gustavo Guanabara) | Vídeo-aula, didática muito elogiada | 🇧🇷 | Grátis | [cursoemvideo.com/curso/python-3-mundo-1](https://www.cursoemvideo.com/curso/python-3-mundo-1/) |
-| **Python para Zumbis** (Fernando Masanori) | Vídeo-aula, clássico brasileiro, 100+ aulas | 🇧🇷 | Grátis | [youtube.com/c/PythonparaZumbis](https://www.youtube.com/c/PythonparaZumbis) |
+| **Python para Zumbis** (Fernando Masanori) | Vídeo-aula, clássico brasileiro, 100+ aulas | 🇧🇷 | Grátis | [youtube.com/c/PythonparaZumbis](https://www.youtube.com/c/PythonparaZumbis) — ⭐ **sequência vídeo a vídeo em [`SEQUENCIA-ZUMBIS.md`](SEQUENCIA-ZUMBIS.md)** |
 
 ### 📖 Apoio e consulta
 
