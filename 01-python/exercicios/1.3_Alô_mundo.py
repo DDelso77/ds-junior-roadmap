@@ -10,7 +10,7 @@
 #print "Alô mundo!!!" # >> Agora  o erro ocorre por falta do paranteses que são
 #os caracteres que indicam que print é um função.
 
-#print ("Alô mundo!!!") # >> Neste caso foi colocado um espaço a esquerda dos parenteses
+# print("Alô mundo!!!") # >> Neste caso foi colocado um espaço no inicio da linha
 #O que indica um erro sintatico, pois em Python o espaço tem a função de indicar
 #que naquele local terá um bloco de código.
 
