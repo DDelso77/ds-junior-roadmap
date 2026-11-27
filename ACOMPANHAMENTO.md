@@ -32,6 +32,7 @@ _(marcos importantes serão registrados aqui — primeiro exercício resolvido, 
 - **27/11/2026** — 🚀 Repositório da jornada criado no GitHub (DS Junior Roadmap)
 - **27/11/2026** — 📔 Primeira sessão de estudo registrada (configuração de ambiente: Python no PATH)
 - **27/11/2026** — 👨‍💻 Primeiros programas Python escritos (4 arquivos de exercícios + Zen of Python estudado)
+- **27/11/2026** — 🔄 Primeiro ciclo completo de correção: 2 previsões de lógica erradas → corrigidas e validadas
 
 ---
 

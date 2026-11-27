@@ -38,7 +38,7 @@ _(as sessões aparecem da mais recente para a mais antiga)_
   - ✅ 3 de 5 previsões de saída corretas de primeira
   - 🔍 2 previsões incorretas identificadas (`and` com valor False) → correção explicada na conversa
   - 🔧 Ajuste conceitual: espaço entre `print` e `(` não gera erro de sintaxe; `print` é função embutida (builtin), não palavra reservada
-- **Dúvidas que surgiram:** nenhuma pendente — 2 erros de previsão aguardando a correção do usuário
+- **Dúvidas que surgiram:** nenhuma pendente — as 2 previsões erradas foram corrigidas pelo usuário e validadas ✓
 - **Próximo passo:** pares 6–8 (tipagem dinâmica/forte, teste de mesa + entrada de dados, Lista I do curso)
 
 **🏆 Conquista desta sessão:** primeiros 4 programas Python escritos e documentados!
