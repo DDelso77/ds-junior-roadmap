@@ -1,6 +1,6 @@
 # ✅ Progresso — Módulo 01: Python
 
-> **Status geral:** 🟡 Em andamento · **Início:** — · **Conclusão:** —
+> **Status geral:** 🟡 Em andamento · **Início:** 27/11/2026 · **Conclusão:** —
 > Marque com `[x]` apenas itens que tenham **critério de conclusão cumprido**.
 
 ## Fase 1 — Fundamentos (semanas 1–3)
