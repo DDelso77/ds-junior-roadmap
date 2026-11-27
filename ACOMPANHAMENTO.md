@@ -6,7 +6,7 @@
 
 | # | Módulo | Status | Progresso | Horas | Última sessão |
 |---|---|---|---|---|---|
-| 01 | Python | 🟡 Em andamento | 1% | 0,5h | 27/11/2026 |
+| 01 | Python | 🟡 Em andamento | 5% | 0,5h + sessão atual | 27/11/2026 |
 | 02 | SQL | ⚪ Não iniciado | 0% | 0h | — |
 | 03 | Estatística + Power BI | ⚪ Não iniciado | 0% | 0h | — |
 | 04 | Machine Learning | ⚪ Não iniciado | 0% | 0h | — |
@@ -29,6 +29,7 @@ _(marcos importantes serão registrados aqui — primeiro exercício resolvido, 
 
 - **27/11/2026** — 🚀 Repositório da jornada criado no GitHub (DS Junior Roadmap)
 - **27/11/2026** — 📔 Primeira sessão de estudo registrada (configuração de ambiente: Python no PATH)
+- **27/11/2026** — 👨‍💻 Primeiros programas Python escritos (4 arquivos de exercícios + Zen of Python estudado)
 
 ---
 

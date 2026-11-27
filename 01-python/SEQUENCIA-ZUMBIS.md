@@ -15,20 +15,20 @@
 
 ## 📆 Semana 1 — 🌱 Primeiros passos (vídeos 1–8)
 
-- [ ] **1.** 🎥 [TWP000 — Apresentação e Motivação](https://youtu.be/YO58tXerKDc) · 3:44
+- [x] **1.** 🎥 [TWP000 — Apresentação e Motivação](https://youtu.be/YO58tXerKDc) · 3:44
   - 💻 Apenas prepare o terreno:abra a playlist, veja a estrutura do curso, garanta que consegue abrir o VS Code.
 
-- [ ] **2.** 🎥 [TWP010 — Instalando o Python](https://youtu.be/HMeshqR0QEY) · 1:15
+- [x] **2.** 🎥 [TWP010 — Instalando o Python](https://youtu.be/HMeshqR0QEY) · 1:15
   - 💻 **Prática:** abra o terminal e confirme `python --version` (seu Python é mais novo que o do vídeo — normal!).
 
-- [ ] **3.** 🎥 [TWP020 — Hello World Interativo](https://youtu.be/i30_y97aktQ) · 8:11
+- [x] **3.** 🎥 [TWP020 — Hello World Interativo](https://youtu.be/i30_y97aktQ) · 8:11
   - 💻 **Prática:** rode `print("Olá, mundo!")` no interpretador interativo E dentro de um arquivo `.py` no VS Code (ex.: `exercicios/hello.py`).
 
-- [ ] **4.** 🎥 [TWP030 — Declarando nossas primeiras variáveis](https://youtu.be/qHx8SRYqW2E) · 7:16
+- [x] **4.** 🎥 [TWP030 — Declarando nossas primeiras variáveis](https://youtu.be/qHx8SRYqW2E) · 7:16
   - 💻 **Prática:** crie `exercicios/minhas-variaveis.py`: nome, idade e meta de estudo → `print(f"Meu nome é {nome}, tenho {idade} anos")`.
   - 🌐 [BeeCrowd 1001 — A+B](https://www.beecrowd.com.br/judge/pt/problems/view/1001): leia dois números e some.
 
-- [ ] **5.** 🎥 [TWP040 — Operadores relacionais e lógicos](https://youtu.be/pDi5VtF9TfA) · 4:31
+- [x] **5.** 🎥 [TWP040 — Operadores relacionais e lógicos](https://youtu.be/pDi5VtF9TfA) · 4:31
   - 💻 **Prática (preveja a saída!):** escreva 6 comparações no interpretador (`3 > 2`, `10 == 10`, `5 != 5 and True`...) — **antes de rodar, chute o resultado no papel**. Depois confira.
 
 - [ ] **6.** 🎥 [TWP050 — Tipagem dinâmica e forte](https://youtu.be/Az0ri1W2Ygc) · 3:40
