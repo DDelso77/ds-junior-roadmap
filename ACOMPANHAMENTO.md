@@ -6,7 +6,7 @@
 
 | # | Módulo | Status | Progresso | Horas | Última sessão |
 |---|---|---|---|---|---|
-| 01 | Python | 🟡 Em andamento | 5% | 0,5h + sessão atual | 27/11/2026 |
+| 01 | Python | 🟡 Em andamento | 5% | ≈2h | 27/11/2026 |
 | 02 | SQL | ⚪ Não iniciado | 0% | 0h | — |
 | 03 | Estatística + Power BI | ⚪ Não iniciado | 0% | 0h | — |
 | 04 | Machine Learning | ⚪ Não iniciado | 0% | 0h | — |
@@ -19,7 +19,9 @@
 
 - **Data de início da jornada:** 26/11/2026
 - **Meta de conclusão:** ~26/05/2027 (6 meses)
-- **Total de horas estudadas:** 0,5h
+- **Total de horas estudadas:** ≈2h (estimado por conteúdo — pares concluídos)
+
+> 💡 **Método de estudo:** sessões fragmentadas nos intervalos das atividades diárias. O que o painel mede é o avanço real (pares concluídos), não o cronômetro. 1 par completo ≈ 25–30 min.
 - **Sessões registradas:** 1
 - **Projetos do portfólio entregues:** 0/3
 

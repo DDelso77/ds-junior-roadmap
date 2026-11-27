@@ -26,7 +26,7 @@ _(as sessões aparecem da mais recente para a mais antiga)_
 
 ## 2026-11-27 — Módulo 01: Pares 1–5 da trilha (primeiros programas, variáveis, f-strings, operadores)
 
-- **Duração:** a confirmar (vídeos: ~25 min + práticas)
+- **Duração:** estudo fragmentado nos intervalos do dia (método: consistência > cronômetro) — estimativa por conteúdo, ~25–30 min por par: **≈1h25**
 - **O que estudei:**
   - Motivação e estrutura do curso (TWP000) e verificação do ambiente (TWP010)
   - Hello world: erros clássicos de sintaxe documentados um a um (maiúsculas, aspas, parênteses)

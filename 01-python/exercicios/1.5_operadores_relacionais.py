@@ -25,7 +25,7 @@ b = 2
 print(a > b) # Resposta: True;
 print(10 == 10) # Resposta: True;
 print(5 != 5) # Resposta: False;
-print(5 != 5 and 5 == 5) # Resposta: True;
-print(a > 2 and b > a) # Resposta: True;
+print(5 != 5 and 5 == 5) # Resposta: False;
+print(a > 2 and b > a) # Resposta: False;
 print(a < 5 and b > 1) # Resposta: True;
 
