@@ -14,7 +14,7 @@ print(A == 42 or B == 42) # >>False => Porque nenhua das opçoes é igual a 42.
 
 notas = 7
 faltas = 21
-print(notas >= 6 and faltas <= 20) # >>#True porque notas é maior que 6 e False porque faltas é maior que 20.
+print(notas >= 6 and faltas <= 20) # >>True porque notas é maior que 6 e False porque faltas é maior que 20.
 
 
 print('Prática (preveja a saída!): escreva 6 comparações no interpretador (`3 > 2`, `10 == 10`, `5 != 5 and True`...\n— antes de rodar, chute o resultado no papel**. Depois confira.')
